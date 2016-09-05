@@ -1,20 +1,6 @@
-# Projeto do Compilador Cooperativo - 2016/2
+## Elementos do Projeto do Compilador Cooperativo
 
-## Definição da linguagem fonte
-bla bla
-
-## Exemplos
-bla bla
-
-## Configuração do editor de textos sensitivo
-bla bla
-
-## Tokens e suas respectivas expressões regulares
-bla bla
-
-## Gramática livre de contexto da linguagem fonte
-bla bla
-
+Esse wiki organiza vários elementos descritivos do projeto do compilador construído de forma cooperativa pelos alunos da turma de Compiladores do semestre 2016/2 dos curso de Ciência da Computação e Engenharia de Computação.
 
 
 
